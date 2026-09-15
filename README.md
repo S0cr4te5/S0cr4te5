@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2021<br>📚 I’m currently pursuing a double major in Computer Engineering and Software Engineering<br>🎯 Goals: Turn caffeine into clean, scalable code<br>🎲 Fun fact: I use Fedora btw</p>
+<p align="left">✨ Creating bugs since 2021<br>📚 Currently pursuing a double major in Computer Engineering and Software Engineering<br>🎯 Goals: Turn caffeine into clean, scalable code<br>🎲 Fun fact: I use Fedora btw</p>
 
 ###
 
